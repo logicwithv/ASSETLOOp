@@ -1,0 +1,1 @@
+document.addEventListener('DOMContentLoaded',()=>{let s=document.querySelector('[data-search]');if(s)s.addEventListener('input',()=>document.querySelectorAll('tbody tr').forEach(r=>r.style.display=r.innerText.toLowerCase().includes(s.value.toLowerCase())?'':'none'));});

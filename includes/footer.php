@@ -1,0 +1,1 @@
+<footer>AssetLoop · Product Lifecycle, Warranty, Maintenance &amp; Resale Management</footer></main><script src="assets/app.js"></script></body></html>
